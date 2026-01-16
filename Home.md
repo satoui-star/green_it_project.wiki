@@ -1,1 +1,1 @@
-Welcome to the green_it_project wiki!
+Welcome to the Elysia wiki!
