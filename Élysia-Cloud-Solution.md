@@ -1,13 +1,73 @@
-<html>
-<body>
-<!--StartFragment--><h1 data-pm-slice="0 0 []">Wiki: Élysia Cloud Solution Sustainability Logic</h1><h2>1. Executive Summary</h2><p>The <strong>Élysia Cloud Solution</strong> is a strategic decision-making framework designed to decouple organizational data growth from environmental impact. Unlike traditional models that treat carbon footprints as static caps, this logic acknowledges a <strong>15% annual data growth rate</strong> and calculates the precise archival volume required to maintain a sustainable efficiency ratio.</p><h2>2. Core Mathematical Logic</h2><h3>2.1 The Shift to Dynamic Scaling</h3><p>The primary innovation in this code is the move from <strong>Absolute Capping</strong> to <strong>Relative Reduction</strong>.</p><ul><li><p><strong>The Problem:</strong> If you cap emissions at Year 0 levels while data grows by 15%, the "Hot" (active) tier eventually has to shrink to zero, which is business-impossible.</p></li><li><p><strong>The Solution:</strong> The logic applies the <code>reduction_target</code> (e.g., 30%) to each year’s projected <strong>Business As Usual (BAU)</strong> emissions.</p></li></ul><p><strong>Sustainability Target Formula:</strong></p><pre><code>Target\ Emissions\ (Year\ N) = BAU\ Emissions\ (Year\ N) \times (1 - Target\ \%)
-</code></pre><p>This ensures that while the total footprint grows with the business, it does so at a <strong>Sustainable Rate</strong>, maintaining the desired efficiency gain relative to inaction.</p><h3>2.2 Archival Volume Requirement</h3><p>To reach the dynamic target, the engine calculates how many Gigabytes (GB) must be offloaded from standard storage to cold/archive storage:</p><p><strong>Strategy Volume Formula:</strong></p><pre><code>Archived\ GB\ Needed = \frac{BAU\ Emissions - Target\ Emissions}{CO2\ Saved\ per\ GB\ Archived}
-</code></pre><p>The model assumes an <strong>85-90% carbon efficiency gain</strong> when moving data to cold tiers (Glacier/Archive), as these drives are powered down or utilize high-density, low-energy infrastructure.</p><h2>3. Environmental Equivalency Logic</h2><p>To move beyond abstract scientific units, the UI utilizes two primary "Human Benchmarks" to provide context for the hard data:</p>
-Metric | Factor | Logic
--- | -- | --
-🌳 Trees | 22 kg CO₂/year | Based on the annual carbon sequestration of one mature tree.
-🚿 Showers | 50 Liters/shower | Standardizes data center cooling water usage into a relatable daily activity.
+Wiki: Élysia Cloud Solution Sustainability Logic
 
-<p><em>Wiki Version 3.5 | Documentation for Élysia Cloud Decision Engine v2.1</em></p><!--EndFragment-->
-</body>
-</html>
+1. Executive Summary
+
+The Élysia Cloud Solution is a strategic decision-making framework designed to decouple organizational data growth from environmental impact. Unlike traditional models that treat carbon footprints as static caps, this logic acknowledges a 15% annual data growth rate and calculates the precise archival volume required to maintain a sustainable efficiency ratio.
+
+2. Core Mathematical Logic
+
+2.1 The Shift to Dynamic Scaling
+
+The primary innovation in this code is the move from Absolute Capping to Relative Reduction.
+
+The Problem: If you cap emissions at Year 0 levels while data grows by 15%, the "Hot" (active) tier eventually has to shrink to zero, which is business-impossible.
+
+The Solution: The logic applies the reduction_target (e.g., 30%) to each year’s projected Business As Usual (BAU) emissions.
+
+Sustainability Target Formula:
+
+Target\ Emissions\ (Year\ N) = BAU\ Emissions\ (Year\ N) \times (1 - Target\ \%)
+
+
+This ensures that while the total footprint grows with the business, it does so at a Sustainable Rate, maintaining the desired efficiency gain relative to inaction.
+
+2.2 Archival Volume Requirement
+
+To reach the dynamic target, the engine calculates how many Gigabytes (GB) must be offloaded from standard storage to cold/archive storage:
+
+Strategy Volume Formula:
+
+Archived\ GB\ Needed = \frac{BAU\ Emissions - Target\ Emissions}{CO2\ Saved\ per\ GB\ Archived}
+
+
+The model assumes an 85-90% carbon efficiency gain when moving data to cold tiers (Glacier/Archive), as these drives are powered down or utilize high-density, low-energy infrastructure.
+
+3. Environmental Equivalency Logic
+
+To move beyond abstract scientific units, the UI utilizes two primary "Human Benchmarks" to provide context for the hard data:
+
+🌳 Trees: 22 kg CO₂/year — Based on the annual carbon sequestration of one mature tree.
+
+🚿 Showers: 50 Liters/shower — Standardizes data center cooling water usage into a relatable daily activity.
+
+These are implemented via the render_metric_card function, which displays the Accurate Data prominently while providing the Emoji Equivalent as a small, non-distracting subscript.
+
+4. Visual Communication Strategy
+
+4.1 Diverging Path Analysis (create_diverging_path_chart)
+
+This is the "Hero" visualization. It uses a Diverging Path model to create emotional urgency:
+
+The Destructive Path (Red/X): Visualizes the exponential surge in emissions if growth is left unmanaged.
+
+The Sustainable Path (Green/Circle): Shows the optimized trajectory where growth is controlled.
+
+The Carbon Waste Gap (Fill Area): Shaded in translucent red, this area represents the Cumulative Debt—the massive quantity of avoidable carbon that will be emitted if archival is delayed.
+
+4.2 Urgent Intervention System
+
+The UI utilizes a custom CSS urgent-alert class. This is strategically placed above the cumulative ROI to ensure the user acknowledges the Immediate Action Required before looking at the financial benefits. It emphasizes that archival is a "Critical Requirement" rather than an optional "IT task."
+
+5. Technical Data Structure (Breakdown Table)
+
+The Technical Breakdown table at the bottom of the dashboard uses a flattened DataFrame to provide full transparency. The column definitions are as follows:
+
+Storage (TB): The total data volume, scaling at the projected growth rate.
+
+Data to Archive (TB): The specific volume required to be offloaded this year to hit the target.
+
+Emissions After Archival: The "Optimized" footprint, showing sustainable growth vs the BAU surge.
+
+Cost Savings (€): The cumulative financial ROI generated by moving to cheaper storage tiers.
+
+Wiki Version 3.10 | Documentation for Élysia Cloud Decision Engine v2.1
