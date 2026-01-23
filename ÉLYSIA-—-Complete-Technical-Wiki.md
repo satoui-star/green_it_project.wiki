@@ -74,9 +74,7 @@ green_it_project/
    - Users can trace numbers back to origins
 
 ### Data flow (conceptual)
-```mermaid
-flowchart TD
-  U[User inputs<br/>(fleet size, refresh cycle,<br/>geography, refurb rate...)] --> R[reference_data_API.py<br/>(prices, CO₂ factors,<br/>grid factors, catalog)]
+
   R --> C[calculator.py<br/>(ShockCalculator, HopeCalculator,<br/>StrategySimulator, ROI...)]
   C --> UI[audit_ui.py<br/>(screen rendering, charts, exports)]
   UI --> O[Outputs<br/>(KPIs, recommendations,<br/>action plans, reports)]
